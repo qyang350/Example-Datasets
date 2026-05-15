@@ -1,0 +1,7 @@
+﻿Funnel Step,Rate A (%),Users A,Rate B (%),Users B,Abs Diff (pp),Rel Lift (%),Drop-off A (%),Drop-off B (%)
+Visited,100,24000,100,24000,0,0,39,30
+Engaged,61,14640,70,16800,9,14.8,27.9,27.1
+Viewed Product,44,10560,51,12240,7,15.9,36.4,31.4
+Add to Cart,28,6720,35,8400,7,25,39.3,34.3
+Checkout Started,17,4080,23,5520,6,35.3,29.4,34.8
+Converted,12,2880,15,3600,3,25,-,-

@@ -1,0 +1,36 @@
+﻿Test name,Homepage hero redesign
+Hypothesis,Redesigned hero increases engagement and CVR
+Start date,2026-04-10
+End date,2026-04-24
+Duration (days),14
+Traffic split,50 / 50
+Total visitors,48210
+Visitors — Control A,24108
+Visitors — Treatment B,24102
+,
+PRIMARY METRIC,
+CVR — Control A (%),3.6
+CVR — Treatment B (%),4.4
+Absolute lift (pp),0.8
+Relative lift (%),22.2
+,
+STATISTICAL RESULTS,
+p-value,0.018
+Confidence level (%),98.2
+Test type,Two-tailed z-test
+MDE (%),5
+Statistical power (%),80
+,
+SECONDARY METRICS,
+AOV — A ($),76.4
+AOV — B ($),76.1
+RPV — A ($),2.75
+RPV — B ($),3.36
+Bounce rate — A (%),41.2
+Bounce rate — B (%),37.8
+Time on page — A (s),102
+Time on page — B (s),128
+,
+RECOMMENDATION,
+Decision,Ship Variant B
+Rationale,"98.2% confidence, +22.2% lift, consistent across segments"
